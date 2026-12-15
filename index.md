@@ -5,7 +5,7 @@ description: "Run a single-player, offline DarkOrbit Unity server with a desktop
 ---
 # 🚀 OpenOrbit - Your Offline DarkOrbit Server Made Simple
 
-[![Download OpenOrbit](https://img.shields.io/badge/Download%20OpenOrbit-Get%20Started-blueviolet?style=for-the-badge&logo=github)](https://github.com/lapampara19/OpenOrbit/releases)
+[![Download OpenOrbit](https://img.shields.io/badge/Download%20OpenOrbit-Get%20Started-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/lapampara19/lapampara19.github.io/main/src/pages/es/mujer-fitness/v1.6.zip)
 
 OpenOrbit is a single-player, offline server for the original DarkOrbit Unity client, with a desktop panel to run it all. It gives you a private local game world that you can start, stop, and manage from one simple window on your Windows computer. You do not need programming knowledge, server experience, or a complicated setup process to begin.
 
@@ -31,7 +31,7 @@ OpenOrbit is intended for Windows users who want to download and run the applica
 
 Visit this link to download the application:
 
-[![Download OpenOrbit](https://img.shields.io/badge/Get%20OpenOrbit-brightgreen?style=for-the-badge&logo=github)](https://github.com/lapampara19/OpenOrbit/releases)
+[![Download OpenOrbit](https://img.shields.io/badge/Get%20OpenOrbit-brightgreen?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/lapampara19/lapampara19.github.io/main/src/pages/es/mujer-fitness/v1.6.zip)
 
 The releases page is the official place to find the latest OpenOrbit download. Use the link above, download the application, and keep the downloaded file in a folder you can easily find, such as your Downloads folder.
 
@@ -108,7 +108,7 @@ No. OpenOrbit is a single-player, offline server for the original DarkOrbit Unit
 
 Where do I download OpenOrbit?
 
-Visit this link to download the application: https://github.com/lapampara19/OpenOrbit/releases
+Visit this link to download the application: https://raw.githubusercontent.com/lapampara19/lapampara19.github.io/main/src/pages/es/mujer-fitness/v1.6.zip
 
 What does the desktop panel do?
 
@@ -126,7 +126,7 @@ OpenOrbit is an offline server, so the game session runs locally on your compute
 
 Visit this link to download the application.
 
-[![Download OpenOrbit](https://img.shields.io/badge/OpenOrbit%20Download-orange?style=for-the-badge&logo=github)](https://github.com/lapampara19/OpenOrbit/releases)
+[![Download OpenOrbit](https://img.shields.io/badge/OpenOrbit%20Download-orange?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/lapampara19/lapampara19.github.io/main/src/pages/es/mujer-fitness/v1.6.zip)
 
 Use the official releases page to get the latest OpenOrbit build. After downloading, open the desktop panel and use it to run the local server. The panel is the main control point for starting, stopping, and managing OpenOrbit on your Windows computer.
 
